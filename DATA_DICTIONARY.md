@@ -35,7 +35,7 @@ Every released `.jpg` image contains lossless injected attribution metadata (no 
 
 ## Excluded Private Fields (Never Published)
 
-The following internal fields exist only in the maintainer's offline `dataset_khusus_split_PRIVATE_ID_MAP_DO_NOT_UPLOAD.csv` (kept outside the repository and blocked by `.gitignore`):
+The following internal fields exist only in the maintainer's offline private ID mapping file (kept outside the repository and blocked by `.gitignore`):
 - Original raw filenames (which included patient names, record numbers, and exam dates in a subset of files)
 - Local server source paths and original pre-cleaning MD5 audit logs
 - `TRAINING` / `VALIDATION` split manifests

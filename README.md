@@ -22,7 +22,7 @@ This repository provides the sanitized **15% testing partition** (patient-level 
 - **Primary Indonesian Clinical Cohort:** Real-world clinical chest radiographs collected from regional referral hospitals in Central Java, Indonesia (**RSUD Prof. Dr. Margono Soekarjo** and **RSUD Banyumas**), capturing adult and mixed-age hospital imaging characteristics distinct from Western pediatric benchmarks (e.g., Kermany et al., 2018).
 - **Strict Leakage-Free & Duplicate-Free Split:** Extracted via stratified **70:15:15** splitting (`seed=42`) with **patient-level and exact-MD5 grouping** across the 9,026-image source corpus — verified **0 cross-split patient cluster overlap**, **0 cross-split MD5 overlap**, **0 within-test exact duplicates**, and **0 cross-class label conflicts** (`1,332` unique SHA-256 digests across `1,145` unique patient clusters).
 - **Class-Blind Random Filenames:** Every image uses a random 12-hex opaque identifier (`cxr_<12-hex>.jpg`) with **zero** patient identifiers and **zero** class keywords (`normal`/`pneumonia`) in the filename.
-- **Native Full Resolution & Lossless Attribution Metadata:** Preserves original clinical JPEG pixel bitstreams bit-for-bit (median `2140 × 2155` px; range `788–3404` px width, `858–3317` px height). All prior EXIF/IPTC/comment headers were stripped and replaced losslessly with sanitized attribution metadata (EXIF, XMP, and JPEG Comment) pointing to [`ed-cxr-pneu`](https://github.com/aandong/id-cxr-pneu).
+- **Native Full Resolution & Lossless Attribution Metadata:** Preserves original clinical JPEG pixel bitstreams bit-for-bit (median `2140 × 2155` px; range `788–3404` px width, `858–3317` px height). All prior EXIF/IPTC/comment headers were stripped and replaced losslessly with sanitized attribution metadata (EXIF, XMP, and JPEG Comment) pointing to [`https://github.com/aandong`](https://github.com/aandong) (repository: [`id-cxr-pneu`](https://github.com/aandong/id-cxr-pneu)).
 
 ---
 
@@ -149,7 +149,7 @@ If you use this test dataset in your research, please cite both this dataset rel
   year         = {2026},
   publisher    = {Telkom University Purwokerto / GitHub},
   version      = {1.0.0},
-  url          = {https://github.com/aandong}
+  url          = {https://github.com/aandong/id-cxr-pneu}
 }
 
 @inproceedings{hidayah2025autoroi,
