@@ -45,7 +45,7 @@ It is a cleaned, stratified **15% held-out sample** of the 9,026-image canonical
 Yes. All metadata, verification scripts, and checksums reside in this repository; full-resolution images (`NORMAL/` and `PNEUMONIA/`) are distributed via the companion Google Drive link in `README.md`.
 
 **Does the dataset contain data that might be considered confidential or personally identifiable?**
-The **raw clinical archive** contained patient identifiers in a subset of filenames. **All released files** strip every filename identifier into random class-blind hex IDs (`cxr_<12-hex>.jpg`), strip all prior EXIF/IPTC/comment headers (retaining only sanitized dataset attribution to `https://github.com/aandong`), replace patient identifiers with opaque cluster tokens (`CLST_XXXX`), and omit all local server paths. Maintainers must additionally verify that no burned-in pixel text overlays contain patient identifiers prior to public upload (see `RELEASE_CHECKLIST.md`).
+The **raw clinical archive** contained patient identifiers in a subset of filenames. **All released files** strip every filename identifier into random class-blind hex IDs (`cxr_<12-hex>.jpg`), strip all prior EXIF/IPTC/comment headers (retaining only sanitized dataset attribution to `https://github.com/aandong`), replace patient identifiers with opaque cluster tokens (`CLST_XXXX`), and omit all local server paths. If any residual burned-in pixel text overlay is discovered in any image, please report it to the maintainer for immediate removal and re-issuance.
 
 ---
 
@@ -102,7 +102,7 @@ The parent 9,026-image corpus has been used in:
 ## 6. Distribution
 
 **How will the dataset be distributed?**
-- **Metadata, documentation, checksums, and code:** Public GitHub repository under [`https://github.com/aandong`](https://github.com/aandong) (< 1 MB).
+- **Metadata, documentation, checksums, and code:** Public GitHub repository at [`https://github.com/aandong/id-cxr-pneu`](https://github.com/aandong/id-cxr-pneu) (< 1 MB).
 - **Full-resolution JPEG images:** External **Google Drive** link published in `README.md` (`NORMAL/` and `PNEUMONIA/`, ~2.51 GiB total; verified against `SHA256SUMS.txt` via `scripts/verify_dataset.py`).
 
 **Under what license will the dataset be distributed?**
