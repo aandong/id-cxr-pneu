@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this dataset or accompanying scripts in your research, please cite both this dataset release and the primary acquisition paper below."
+type: dataset
+title: "Indonesian Primary Chest X-Ray Pneumonia Test Dataset (ID-CXR-Pneu-Test)"
+version: 1.0.0
+date-released: 2026-12-04
+license: CC-BY-NC-4.0
+url: "https://github.com/aandong/id-cxr-pneu"
+repository-code: "https://github.com/aandong/id-cxr-pneu"
+abstract: >-
+  A de-identified, duplicate-free, leakage-free held-out testing dataset of 1,332
+  full-resolution Indonesian clinical chest radiographs (603 NORMAL, 729 PNEUMONIA)
+  partitioned at the patient and exact-MD5 cluster level (cleaned 15% split from a
+  9,026-image primary hospital corpus in Central Java, Indonesia).
+keywords:
+  - chest radiograph
+  - pneumonia detection
+  - medical imaging
+  - computer vision
+  - clinical benchmark
+  - Indonesia
+authors:
+  - family-names: Saputra
+    given-names: Wahyu Andi
+    orcid: "https://orcid.org/0000-0001-7071-1658"
+    affiliation: "Department of Informatics Engineering, Faculty of Informatics, Telkom University, Purwokerto, Central Java, Indonesia"
+    email: andiwahyu@telkomuniversity.ac.id
+    website: "https://github.com/aandong"
+references:
+  - type: conference-paper
+    title: "Auto-ROI for Indonesian primary thoracic dataset in CNN-pneumonia classification"
+    authors:
+      - family-names: Hidayah
+        given-names: A. N.
+      - family-names: Saputra
+        given-names: W. A.
+    collection-title: "Proceedings of the 5th International Conference on Intelligent Cybernetics Technology & Applications (ICICyTA)"
+    year: 2025
+    start: 1
+    end: 6
+    doi: "10.1109/ICICyTA68677.2025.11362507"

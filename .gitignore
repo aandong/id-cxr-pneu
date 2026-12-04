@@ -1,0 +1,21 @@
+# NEVER commit private PHI mappings or raw source manifests
+private_id_map.csv
+split_70_15_15_manifest.csv
+*private*.csv
+*PRIVATE*.csv
+*raw*
+
+# Binary image directories (hosted on Google Drive, ~2.51 GiB)
+NORMAL/
+PNEUMONIA/
+images/
+*.tar.gz
+*.zip
+
+# OS / Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+*.ipynb_checkpoints/

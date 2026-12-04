@@ -1,0 +1,48 @@
+# Licensing
+
+This repository uses a **dual-licensing model** separating the medical imaging dataset from the accompanying utility scripts.
+
+Maintainer & Official Profile: https://github.com/aandong
+
+---
+
+## 1. Dataset & Documentation — CC BY-NC 4.0
+
+All chest radiograph images (`NORMAL/`, `PNEUMONIA/`), metadata manifests (`metadata.csv`), checksums (`SHA256SUMS.txt`), and documentation (`README.md`, `DATASHEET.md`, `DATA_DICTIONARY.md`) are licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**.
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format.
+- **Adapt** — remix, transform, and build upon the material.
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit to Wahyu Andi Saputra (https://github.com/aandong; see `CITATION.cff` and `README.md`), provide a link to the license, and indicate if changes were made.
+- **NonCommercial** — You may not use the dataset for commercial purposes without prior written permission from the copyright holder and collaborating institutions.
+- **No Re-identification** — Users must not attempt to re-identify any individual patient or link radiographs to external clinical records.
+
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Copyright (c) 2026 Wahyu Andi Saputra (https://github.com/aandong), Telkom University Purwokerto.
+
+---
+
+## 2. Utility Scripts (`scripts/`) — MIT License
+
+Copyright (c) 2026 Wahyu Andi Saputra (https://github.com/aandong)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
